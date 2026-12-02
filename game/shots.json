@@ -1,0 +1,24 @@
+{
+  "shots": [
+    {
+      "name": "cover",
+      "description": "Mid-crisis play with RISK multiplier x6, near-miss sparks, comet in hand, storm timer 00:37, wave 4, HUD complete",
+      "url": "?shot=cover&seed=1"
+    },
+    {
+      "name": "rush",
+      "description": "COMET RUSH event: comet shower with multiple comets descending for banking",
+      "url": "?shot=rush&seed=1"
+    },
+    {
+      "name": "over",
+      "description": "Game over screen with final score and death reason",
+      "url": "?shot=over&seed=1"
+    },
+    {
+      "name": "surge",
+      "description": "Wave 8 ASTEROID SURGE: heavy debris field, fastest spawning rate",
+      "url": "?shot=surge&seed=1"
+    }
+  ]
+}
